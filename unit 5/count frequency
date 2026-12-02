@@ -1,0 +1,16 @@
+numbers = [1, 2, 3, 2, 1, 4, 2, 3]
+
+frequency = {}
+
+for i in numbers:
+    if i in frequency:
+        frequency[i] += 1
+    else:
+        frequency[i] = 1
+
+print("List:", numbers)
+print("Frequency of each element:")
+
+for key, value in frequency.items():
+    print(key, ":", value)
+
